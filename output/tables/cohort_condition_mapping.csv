@@ -1,0 +1,55 @@
+cohort_group,cohort_condition,n
+Blood disorders (incl. sickle cell),Homozygous sickle cell disease (HSCD),1
+Blood disorders (incl. sickle cell),Sickle cell anemia (SCA): confirmed hemoglobin SS or hemoglobin S beta-zero thalassemia,1
+COVID-19,COVID-19,1
+COVID-19,COVID-19 (SARS-CoV-2 infection confirmed by RT-PCR),1
+COVID-19,COVID-19 (SARS-CoV-2 infection with sequenced lineage),1
+COVID-19,"COVID-19 (confirmed by PCR or rapid antigen test, or managed as COVID-19 on imaging or typical symptoms)",1
+COVID-19,"COVID-19 (critically ill patients with COVID-19 confirmed by RT-PCR, admitted to an intensive care unit)",1
+COVID-19,COVID-19 (healthcare workers who tested positive for COVID-19),1
+COVID-19,COVID-19 (rRT-PCR confirmed),1
+COVID-19,COVID-19 confirmed by RT-PCR or rapid antigen test (hospitalised patients),1
+COVID-19,COVID-19 confirmed by a positive SARS-CoV-2 RT-PCR test (hospital inpatients),1
+COVID-19,COVID-19 infection (hospitalised patients with at least one positive SARS-CoV-2 RT-PCR result),1
+COVID-19,Confirmed COVID-19 (PCR or antigen test),1
+COVID-19,Confirmed COVID-19 (PCR-RT confirmed novel coronavirus cases),1
+COVID-19,Confirmed or suspected COVID-19 (critical or severe cases) admitted to the ICU,1
+COVID-19,Laboratory-confirmed (RT-PCR) COVID-19,1
+COVID-19,Laboratory-confirmed COVID-19,1
+COVID-19,"Patients hospitalized with COVID-19 (RT-PCR confirmed), aged 20 years and older",1
+COVID-19,RT-PCR confirmed COVID-19 (inpatients),1
+COVID-19,RT-PCR-confirmed COVID-19,1
+COVID-19,SARS-CoV-2/COVID-19 (positive Real Time-PCR test),1
+Cancers,Breast cancer with COVID-19 infection confirmed by RT-PCR,1
+Cancers,"Children diagnosed with cancer registered in VIGICANCER from March 25, 2020 (national COVID-19 lockdown in Colombia), to December 31, 2021.",1
+HIV/AIDS,People living with HIV (PLWH) receiving antiretroviral treatment (ART),1
+Lower respiratory infections,"Device-associated infection (ventilator-associated pneumonia, central-line-associated bloodstream infection or catheter-associated urinary tract infection) in the intensive care unit",1
+Malnutrition and starvation,Children aged 0-59 months hospitalised with complicated severe acute malnutrition (SAM),1
+Malnutrition and starvation,Complicated severe acute malnutrition (SAM),1
+Malnutrition and starvation,Severe acute malnutrition (SAM),1
+Malnutrition and starvation,"Severe acute malnutrition (SAM), admitted to the community-based management of acute malnutrition (CMAM) programme",1
+Malnutrition and starvation,"Severe wasting (weight/height < -3 standard deviations), admitted for inpatient treatment; the hospital protocol calls it severe acute malnutrition",1
+Malnutrition and starvation,Uncomplicated severe acute malnutrition (SAM) following breastfeeding failure,1
+Maternal conditions,Abortion-related complications (women presenting with complications of spontaneous or induced abortion before 28 weeks of gestation),1
+Maternal conditions,Maternal deaths,1
+Maternal conditions,Pregnancy in women with mechanical heart valve prostheses on vitamin K antagonist (warfarin) therapy,1
+Meningitis and encephalitis,Bacterial meningitis,1
+Neonatal and congenital,Blood culture-proven Burkholderia cepacia complex (BCC) bacteremia within the first 72 h following admission to the neonatal intensive care unit,1
+Neonatal and congenital,"Neural tube defects (NTDs): births affected by anencephaly, spina bifida or encephalocele",1
+Other epidemic diseases,Confirmed Lassa fever cases,1
+Other epidemic diseases,Confirmed dengue cases (positive by qRT-PCR and/or DENV IgM confirmed by PRNT90),1
+Other epidemic diseases,"Confirmed monkeypox cases (suspected case with laboratory confirmation by serology, molecular detection of viral DNA, or virus isolation)",1
+Other epidemic diseases,Ebola virus disease,1
+Self-harm,Suicide,1
+Sepsis and other infections,"Severe adenovirus infection (adenovirus detected by FilmArray or antigen test, requiring ventilatory or vasoactive support)",1
+Tuberculosis,Drug-sensitive tuberculosis (adults on treatment for DS-TB),1
+Tuberculosis,Pulmonary tuberculosis (TB),1
+Unintentional injury,Trauma (trauma patients admitted to the intensive care unit),1
+Vaccine-preventable diseases,Acute watery diarrhoea (AWD) during the cholera outbreak,1
+Vaccine-preventable diseases,Diphtheria (cases meeting the WHO case definition; reported as probable cases),1
+Vaccine-preventable diseases,"Hepatitis A that progressed to fulminant hepatic failure (paediatric cases, with acute malnutrition)",1
+Vaccine-preventable diseases,Reported measles cases (suspected and confirmed) in the Integrated Disease Surveillance and Response (IDSR) system,1
+Vaccine-preventable diseases,"Suspected cholera cases (NCDC case definition: acute watery diarrhoea, with or without vomiting, during a cholera epidemic); few were laboratory confirmed",1
+Vaccine-preventable diseases,Tetanus,1
+Violence and conflict,Blast and gunshot-induced penetrating traumatic vascular injuries (patients who underwent revascularization),1
+Violence and conflict,"Conflict-related injuries: trauma patients with injuries sustained in Mosul and attributable to the conflict (firearm, ordnance or improvised explosive device)",1

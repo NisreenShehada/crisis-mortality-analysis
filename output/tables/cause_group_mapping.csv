@@ -1,0 +1,181 @@
+cause_group,cause_label,n_values
+Blood disorders (incl. sickle cell),Acute jaundice syndrome,2
+Blood disorders (incl. sickle cell),Anemia,2
+Blood disorders (incl. sickle cell),Anemia and hypoxia,4
+Blood disorders (incl. sickle cell),Other: blood loss,1
+COVID-19,COVID-19,2
+Cancers,Acute leukemia with complications,1
+Cancers,All cancers,12
+Cancers,Cancer,4
+Cancers,Malignant neoplasms of the digestive organs and peritoneum,1
+Cancers,Other: cancer,1
+Cancers,Progressive disease (cancer-related: relapse/progression),11
+Cardiovascular diseases,All vascular,12
+Cardiovascular diseases,CHF,2
+Cardiovascular diseases,Cerebrovascular diseases,1
+Cardiovascular diseases,Congestive heart disease,2
+Cardiovascular diseases,Hypertension and stroke,2
+Cardiovascular diseases,Hypertensive disease,1
+Cardiovascular diseases,"Immediate: Single-organ failure (Cardiac arrest, CHF, HHF, MI, RF, LF, CNS)",2
+Cardiovascular diseases,Intracranial bleeding,2
+Cardiovascular diseases,Other: hypertension,1
+Cardiovascular diseases,"Single-organ failure (Cardiac arrest, CHF, HHF, MI, RF, LF, CNS)",2
+Cardiovascular diseases,Valve thrombosis,2
+Cardiovascular diseases,cardiogenic shock,2
+Chronic respiratory diseases,Asthma,2
+Chronic respiratory diseases,Asthma and chronic respiratory,6
+Chronic respiratory diseases,Hyper-Active Airway Disorder (HAAD),2
+Chronic respiratory diseases,Other: asthma,1
+Diabetes and endocrine,"Diabetes, DKA, HHS, Hypoglycemia",2
+Diabetes and endocrine,Other: diabetes,1
+Diabetes and endocrine,Thyrotoxicosis/Goiter,2
+Diabetes and endocrine,Type I Diabetes with DKA,2
+Diarrhoeal diseases,AGE,2
+Diarrhoeal diseases,Acute Gastro-Enteritis with Dehydration,2
+Diarrhoeal diseases,Acute watery diarrhea 5 years and above,2
+Diarrhoeal diseases,Acute watery diarrhea under 5 years,2
+Diarrhoeal diseases,Diarrheal diseases/Dysentery,2
+Diarrhoeal diseases,Diarrhoea,35
+Diarrhoeal diseases,Dysentery,2
+Diarrhoeal diseases,Gastroenteritis,2
+Diarrhoeal diseases,Gastroenteritis and sepsis,1
+Diarrhoeal diseases,Intestinal infectious diseases,1
+Digestive and kidney diseases,Acute Kidney Injury,2
+Digestive and kidney diseases,"Acute abdomen (BOO, intestinal obstruction, acute bowel obstruction)",2
+Digestive and kidney diseases,Chronic kidney disease,2
+Digestive and kidney diseases,Chronic liver disease,2
+Digestive and kidney diseases,Hernia,3
+Digestive and kidney diseases,Kidney failure,6
+Digestive and kidney diseases,Liver and alcohol related,6
+Digestive and kidney diseases,Other digestive,6
+Digestive and kidney diseases,Other: gastritis,1
+Digestive and kidney diseases,PUD and upper GI bleeding,2
+HIV/AIDS,HIV-related deaths,9
+HIV/AIDS,HIV/AIDS,18
+Lower respiratory infections,Acute respiratory infection,2
+Lower respiratory infections,Acute respiratory infections (ARI),1
+Lower respiratory infections,Bronchiolitis,2
+Lower respiratory infections,CROUP,2
+Lower respiratory infections,Pneumonia,31
+Lower respiratory infections,Pneumonia/influenza,2
+Lower respiratory infections,Respiratory infection,14
+Lower respiratory infections,Severe Pneumonia,3
+Malaria and fever,Fever/malaria,18
+Malaria and fever,Malaria,4
+Malnutrition and starvation,Immediate: Severe acute malnutrition (SAM),2
+Malnutrition and starvation,Immediate: Starvation,2
+Malnutrition and starvation,New-malnutrition-related causes,1
+Malnutrition and starvation,Nutritional diseases,6
+Malnutrition and starvation,Other: malnutrition,1
+Malnutrition and starvation,"SAM+ (Pneumonia, diarrhea/dysentery, sepsis)",2
+Malnutrition and starvation,Severe acute malnutrition (SAM),4
+Malnutrition and starvation,Starvation,35
+Malnutrition and starvation,Undernutrition-related causes,1
+Maternal conditions,Abortion or miscarriage,1
+Maternal conditions,Hypertensive disorders of pregnancy,1
+Maternal conditions,Indirect maternal: co-incidental,1
+Maternal conditions,Indirect maternal: communicable diseases,1
+Maternal conditions,Indirect maternal: non-communicable diseases,1
+Maternal conditions,Maternal,12
+Maternal conditions,Maternal death during pregnancy,6
+Maternal conditions,Maternal sepsis,1
+Maternal conditions,Maternal: Direct causes,4
+Maternal conditions,Maternal: Indirect causes,4
+Maternal conditions,Miscarriage/Fetal demise <28 weeks,6
+Maternal conditions,Obstetric haemorrhage,4
+Maternal conditions,"Obstetric-related complications (PPH, bleeding 2ry PPH)",2
+Maternal conditions,Other maternal,4
+Maternal conditions,Pregnancy related,13
+Meningitis and encephalitis,Meningitis,6
+Meningitis and encephalitis,Meningitis/encephalitis,18
+Meningitis and encephalitis,Other: meningitis,1
+Neonatal and congenital,Birth asphyxia/birth trauma,6
+Neonatal and congenital,Congenital Anomaly,2
+Neonatal and congenital,Congenital diseases,1
+Neonatal and congenital,Perinatal/neonatal (infant),8
+Neonatal and congenital,Prematurity/low birthweight,6
+Neonatal and congenital,Stillbirth/neonatal death,6
+Neurological conditions,Epilepsy,14
+Neurological conditions,Other: epilepsy,1
+Neurological conditions,Seizure,2
+Organ failure and shock (mechanism),Hypovolemic Shock,2
+Organ failure and shock (mechanism),Immediate: Multi-organ failure,4
+Organ failure and shock (mechanism),Immediate: Respiratory failure,4
+Organ failure and shock (mechanism),Immunosuppression,2
+Organ failure and shock (mechanism),Multi-organ failure,4
+Organ failure and shock (mechanism),multi-organ failure,2
+Organ failure and shock (mechanism),respiratory failure,2
+Other causes,Aging,2
+Other causes,Non-hunger death,14
+Other causes,Other,12
+Other causes,Other causes of death,3
+Other causes,Other chronic medical illnesses,2
+Other causes,Other conditions,2
+Other causes,Other direct causes,4
+Other causes,Other non-communicable,30
+Other causes,Other: old age,1
+Other causes,Other: post-surgery,1
+Other causes,Other: vomiting,1
+Other causes,"Others (Epileptic seizure, fat metabolism, head mass, Hypothermia, Bone tumor, upper airway obstruction…)",2
+Other causes,Respiratory diseases other than COVID-19,1
+Other causes,Surgical conditions,2
+Other causes,Unusual events,2
+Other epidemic diseases,Dengue,2
+Other epidemic diseases,Ebola,2
+Self-harm,Hanging,3
+Self-harm,Suicide,13
+Sepsis and other infections,"Dehydration, hypov, septic shock, shock, electrolyte imbalance",2
+Sepsis and other infections,Immediate: Infection,4
+Sepsis and other infections,Infection,2
+Sepsis and other infections,Infections,5
+Sepsis and other infections,Infectious cause,3
+Sepsis and other infections,Other infections,12
+Sepsis and other infections,Other infectious and parasitic,12
+Sepsis and other infections,Other: skin infection,1
+Sepsis and other infections,Sepsis,8
+Sepsis and other infections,Urinary Tract Infection,2
+Sepsis and other infections,septic shock,2
+Tuberculosis,Tuberculosis,30
+Tuberculosis,Tuberculosis and HIV,2
+Unintentional injury,Accidents,1
+Unintentional injury,Burn,2
+Unintentional injury,Fall,2
+Unintentional injury,Falls,6
+Unintentional injury,Foreign Body,2
+Unintentional injury,Injuries,14
+Unintentional injury,Injury,3
+Unintentional injury,MVC,2
+Unintentional injury,Other unintentional injuries,12
+Unintentional injury,Poisoning by pesticides,1
+Unintentional injury,Road traffic accidents,12
+Unintentional injury,Trauma/accident,14
+Unknown or ill-defined,Don't know,15
+Unknown or ill-defined,Ill-defined/unknown,30
+Unknown or ill-defined,Immediate: Undefined cause of death,4
+Unknown or ill-defined,N/A (unavailable cause of death),2
+Unknown or ill-defined,Unknown,1
+Vaccine-preventable diseases,AFP,2
+Vaccine-preventable diseases,Diphtheria,2
+Vaccine-preventable diseases,Measles,17
+Vaccine-preventable diseases,Neonatal tetanus,2
+Vaccine-preventable diseases,Other: hepatitis,1
+Vaccine-preventable diseases,Pertussis,2
+Vaccine-preventable diseases,meningococcal meningitis,6
+Vaccine-preventable diseases,pneumococcal meningitis,1
+Violence and conflict,Air/drone strike,2
+Violence and conflict,Armed clash,2
+Violence and conflict,Assault,2
+Violence and conflict,Assaults,12
+Violence and conflict,Attack,2
+Violence and conflict,Government regains territory,2
+Violence and conflict,Grenade,2
+Violence and conflict,Gunshot,2
+Violence and conflict,Mob violence,2
+Violence and conflict,Non-state actor overtakes territory,2
+Violence and conflict,Remote explosive/landmine/IED,2
+Violence and conflict,Sexual violence,2
+Violence and conflict,Shelling/artillery/missile attack,2
+Violence and conflict,Suicide bomb,2
+Violence and conflict,Violence,13
+Violence and conflict,Violent demonstration,2
+Violence and conflict,Violent events (all types),6

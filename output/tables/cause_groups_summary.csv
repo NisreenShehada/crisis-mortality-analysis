@@ -1,0 +1,27 @@
+cause_group,papers,strata,values,example_wording
+Lower respiratory infections,9,14,53,Respiratory infection | Pneumonia | Acute respiratory infections (ARI) | Pneumonia/influenza
+Diarrhoeal diseases,8,12,47,Diarrhoea | Gastroenteritis and sepsis | Acute Gastro-Enteritis with Dehydration | AGE
+Cardiovascular diseases,7,10,31,Other: hypertension | All vascular | Cerebrovascular diseases | Hypertensive disease
+Other causes,7,19,77,Other | Other: old age | Other: vomiting | Other: post-surgery
+Sepsis and other infections,7,13,53,Other: skin infection | Infectious cause | Sepsis | Infections
+Unintentional injury,7,11,68,Trauma/accident | Poisoning by pesticides | Injuries | Other unintentional injuries
+Cancers,6,14,30,Acute leukemia with complications | Other: cancer | Progressive disease (cancer-related: relapse/progression) | All cancers
+Malnutrition and starvation,5,16,53,Other: malnutrition | Nutritional diseases | New-malnutrition-related causes | Severe acute malnutrition (SAM)
+Meningitis and encephalitis,5,7,25,Other: meningitis | Meningitis/encephalitis | Meningitis
+Neonatal and congenital,5,6,29,Perinatal/neonatal (infant) | Birth asphyxia/birth trauma | Prematurity/low birthweight | Congenital diseases
+Unknown or ill-defined,5,12,49,Don't know | Ill-defined/unknown | N/A (unavailable cause of death) | Unknown
+Vaccine-preventable diseases,5,7,31,Measles | Other: hepatitis | pneumococcal meningitis | meningococcal meningitis
+Blood disorders (incl. sickle cell),4,5,9,Other: blood loss | Anemia | Anemia and hypoxia | Acute jaundice syndrome
+Chronic respiratory diseases,4,4,11,Other: asthma | Asthma and chronic respiratory | Hyper-Active Airway Disorder (HAAD) | Asthma
+Maternal conditions,4,9,59,Pregnancy related | Maternal: Direct causes | Obstetric haemorrhage | Other maternal
+Neurological conditions,4,5,17,Other: epilepsy | Epilepsy | Seizure
+Tuberculosis,4,8,31,Tuberculosis | Tuberculosis and HIV
+Violence and conflict,4,8,56,Violence | Assaults | Assault | Gunshot
+Diabetes and endocrine,3,3,7,"Other: diabetes | Type I Diabetes with DKA | Diabetes, DKA, HHS, Hypoglycemia | Thyrotoxicosis/Goiter"
+Digestive and kidney diseases,3,3,30,Hernia | Other: gastritis | Kidney failure | Liver and alcohol related
+Malaria and fever,3,6,19,Fever/malaria | Malaria
+Organ failure and shock (mechanism),3,6,20,Hypovolemic Shock | respiratory failure | multi-organ failure | Multi-organ failure
+HIV/AIDS,2,12,27,HIV-related deaths | HIV/AIDS
+Other epidemic diseases,2,2,4,Ebola | Dengue
+Self-harm,2,4,16,Hanging | Suicide
+COVID-19,1,2,2,COVID-19

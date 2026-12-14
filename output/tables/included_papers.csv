@@ -1,0 +1,68 @@
+rec_number,first_author,pub_year,country,crisis_drivers,setting,study_design,period_start,period_end,n_strata,metrics,extractor_type
+107987,Abdi A,2021,Somalia,Armed conflict; Epidemic / pandemic; Political instability,Not reported,Other (specify),2020,2020,1,Deaths (n),AI single
+27853,Abdulkarim MA,2020,Nigeria,Epidemic / pandemic,Not reported,Case series (retrospective review of patient records),2015,2018,8,"Deaths (n), Ratio, Risk",AI adjudicated
+30869,Al-Dar AA,2022,Yemen,Armed conflict; Epidemic / pandemic,Not reported,Cross-sectional study; Secondary analysis of an existing study / dataset,2017,2020,11,"Deaths (%), Deaths (n), Ratio, Risk",AI single
+124229,Ali N,2022,Pakistan,Not reported,Mixed,Case-control study,2018,2021,2,Deaths (n),AI adjudicated
+1708,Antoun I,2023,Syria/Syrian Arab Republic,Armed conflict; Epidemic / pandemic; Political instability; Economic crisis,Health facility,Cohort study,2021,2022,3,"Deaths (%), Deaths (n), Ratio, Risk",AI adjudicated
+176257,Arias-Murillo YR,2021,Colombia,"Epidemic / pandemic; Epidemic control measures (lockdown, movement restrictions)",Health facility,Cohort study,2020,2020,7,"Deaths (%), Deaths (n), Risk",AI adjudicated
+48462,Arnaout AY,2024,Syria/Syrian Arab Republic,Epidemic / pandemic,Health facility,Cohort study,2022,2022,2,"Deaths (n), Risk",AI adjudicated
+79482,Aruna,2019,Democratic Republic of Congo,Epidemic / pandemic,Community,Not reported,2018,2019,1,"Deaths (%), Deaths (n)",Human
+155753,Baazab MSM,2022,Yemen,Armed conflict; Famine / food insecurity; Population displacement; Economic crisis,Health facility,Cohort study,2018,2020,3,"Deaths (n), Other, Risk",AI adjudicated
+3773,Bake JF,2025,Democratic Republic of Congo,Armed conflict; Population displacement,Health facility,Case series (retrospective review of patient records),2021,2023,5,"Deaths (%), Deaths (n), Ratio, Risk",AI single
+149229,Berihu BA,2025,Ethiopia,Armed conflict; Famine / food insecurity; Siege or blockade,Health facility,Case-control study,2023,2024,1,"Deaths (n), Risk",AI adjudicated
+4669,Birchenall-Jiménez CI,2025,Colombia,"Armed conflict; Epidemic / pandemic; Population displacement; Epidemic control measures (lockdown, movement restrictions)",Not reported,Cohort study; Secondary analysis of an existing study / dataset,2020,2022,12,"Deaths (n), Ratio, Risk",AI single
+36730,Bwakura-Dangarembizi M,2023,Zimbabwe; Multi-country (pooled); Other (specify),Not reported,Not reported,Cohort study,2016,2018,9,Other,AI adjudicated
+43642,"Cetin, B.S.",2022,Syria/Syrian Arab Republic; Other (specify),Armed conflict; Epidemic / pandemic,Health facility,Case series (retrospective review of patient records),2017,2018,1,"Deaths (%), Deaths (n), Risk",AI adjudicated
+40832,Checchi F,2023,Nigeria,Armed conflict; Epidemic / pandemic; Famine / food insecurity; Population displacement,Community,Secondary analysis of an existing study / dataset; Statistical modelling or small-area estimation,NA,NA,13,"Deaths (%), Deaths (n), Excess, Rate, Ratio",AI single
+144203,Cisse VMP,2024,Senegal,Epidemic / pandemic,Health facility,Case series (retrospective review of patient records),2021,2022,4,"Deaths (n), Risk",AI adjudicated
+12428,Crellen T,2019,Central African Republic,Armed conflict; Epidemic / pandemic,Health facility,Other (specify),NA,NA,2,"Deaths (n), Risk",Human
+34275,Daw MA,2021,Libya,Armed conflict; Epidemic / pandemic,Not reported,Case series (retrospective review of patient records),2020,2020,15,"Deaths (%), Deaths (n), Risk",AI single
+156801,"Dieng, I.",2022,Senegal,Epidemic / pandemic,Not reported,Cross-sectional study,2018,2018,1,Deaths (n),AI adjudicated
+45431,Dube SJ,2025,Ethiopia,Not reported,Health facility,Case series (retrospective review of patient records),2021,2022,6,"Deaths (%), Deaths (n), Ratio, Risk",AI adjudicated
+45591,Egbon OA,2025,Nigeria,Armed conflict; Political instability; Population displacement,Community,Ecological study; Secondary analysis of an existing study / dataset; Statistical modelling or small-area estimation,1997,2021,3,"Deaths (n), Other, Ratio",Human
+24887,Elhadi M,2021,Libya,Armed conflict; Epidemic / pandemic; Economic crisis,Health facility,Cohort study,2020,2020,2,"Deaths (%), Deaths (n), Ratio, Risk",AI adjudicated
+38685,Elimian K,2022,Nigeria,Armed conflict; Epidemic / pandemic,Mixed,Secondary analysis of an existing study / dataset,2020,2021,7,"Deaths (%), Deaths (n), Ratio, Risk",AI adjudicated
+43893,Erba N,2022,Sudan,Not reported,Not reported,Case series (retrospective review of patient records),2017,2021,4,"Deaths (%), Deaths (n), Risk",AI single
+135425,Escobar MF,2024,Colombia,Epidemic / pandemic,Not reported,Cohort study; Mixed-methods study,NA,NA,2,"Deaths (n), Rate",Human
+165072,Eteng W-E,2018,Nigeria,Epidemic / pandemic,Not reported,Other (specify),2017,2018,1,"Deaths (n), Risk",AI adjudicated
+157928,Fatima S,2022,Pakistan,Epidemic / pandemic,Health facility,Cohort study,2021,2021,3,"Deaths (n), Ratio, Risk",AI single
+31956,Forero-Peña DA,2022,Venezuela,"Epidemic / pandemic; Political instability; Economic crisis; Epidemic control measures (lockdown, movement restrictions)",Not reported,Retrospective cohort reconstructed from a survey (sibling or parental survival),2020,2020,2,"Deaths (n), Risk",Human
+49324,Glenet M,2024,Chad,"Epidemic / pandemic; Epidemic control measures (lockdown, movement restrictions)",Not reported,Cohort study,NA,NA,2,"Deaths (n), Risk",AI single
+25416,Gudina EK,2021,Ethiopia,Epidemic / pandemic,NA,Other (specify),2020,2020,3,"Deaths (%), Deaths (n), Risk",AI single
+46701,Haileselassie M,2024,Ethiopia,Armed conflict; Famine / food insecurity; Population displacement; Other (specify),Mixed,Cross-sectional study,2022,2023,13,"Deaths (%), Deaths (n), Ratio",AI adjudicated
+2620,Hanafi I,2025,Syria/Syrian Arab Republic,Armed conflict; Epidemic / pandemic,NA,Secondary analysis of an existing study / dataset; Case series (retrospective review of patient records),NA,NA,6,"Deaths (n), Ratio, Risk",AI single
+47843,Hussein AM,2024,Somalia,Armed conflict,Health facility,Case series (retrospective review of patient records),2018,2023,10,"Deaths (%), Deaths (n), Risk",AI single
+24099,Ibrahim BS,2019,Nigeria,Epidemic / pandemic,Not reported,Secondary analysis of an existing study / dataset,NA,NA,3,"Deaths (n), Risk",AI adjudicated
+48788,Jima LM,2024,Ethiopia,Epidemic / pandemic,Health facility,Cohort study,2021,2022,4,"Deaths (n), Ratio, Risk",AI single
+153428,Kamazizwa V,2023,Zimbabwe,Not reported,Not reported,Secondary analysis of an existing study / dataset; Other (specify),NA,NA,2,Risk,AI single
+25062,Kassaw A,2021,Ethiopia,Not reported,Health facility,Cohort study,2016,2019,3,"Deaths (n), Other, Rate, Ratio, Risk",AI single
+33661,Kitila FL,2021,Ethiopia,Not reported,Health facility,Case series (retrospective review of patient records),2014,2019,4,"Deaths (%), Deaths (n), Ratio, Risk",AI single
+134776,Klein LJ,2023,Nigeria,Not reported,Not reported,Cohort study; Secondary analysis of an existing study / dataset,2016,2020,12,"Deaths (%), Deaths (n), Rate, Ratio, Risk",AI adjudicated
+41575,Kıratlı K,2024,Somalia,Armed conflict; Population displacement,Health facility,Case series (retrospective review of patient records),2022,2023,1,"Deaths (n), Risk",AI adjudicated
+22442,Mac PA,2019,Nigeria,Not reported,Mixed,Mixed-methods study,NA,NA,3,"Deaths (n), Risk",AI adjudicated
+40470,Malaeb R,2023,Iraq,Epidemic / pandemic,Health facility,Case series (retrospective review of patient records),NA,NA,2,"Deaths (%), Deaths (n), Risk",AI single
+187705,Mekonnen W,2024,Ethiopia,Not reported,Community,Cross-sectional study,2016,2020,8,"Deaths (%), Deaths (n), Rate, Ratio, Risk",AI single
+44746,Montes K,2021,Guatemala,Not reported,Not reported,Cohort study,2016,2017,5,"Deaths (%), Deaths (n), Ratio, Risk",AI single
+15268,Nerlander MP,2019,Iraq,Armed conflict,Health facility,Case series (retrospective review of patient records),2016,2017,1,"Deaths (n), Risk",AI single
+179421,Ocampo DP,2024,Colombia,Epidemic / pandemic,Health facility,Cohort study,2020,2021,2,"Deaths (n), Risk",AI single
+90771,Ospina Serrano AV,2021,Colombia,Epidemic / pandemic,Not reported,Cohort study,2020,2020,3,"Deaths (%), Ratio, Risk",AI single
+175446,Otuonye NM,2021,Nigeria,Epidemic / pandemic,Health facility,Case series (retrospective review of patient records),2020,2020,1,"Deaths (n), Risk",AI single
+1033,Pappalardo S,2025,Ethiopia,Not reported,Health facility,Case series (retrospective review of patient records),2018,2023,1,"Deaths (n), Risk",AI adjudicated
+37504,Pasquier E,2023,Central African Republic; Nigeria,Armed conflict; Natural hazard / climate-related crisis; Political instability; Population displacement,Health facility,Cross-sectional study,NA,NA,9,"Deaths (n), Other, Risk",AI single
+186956,Ramirez O,2024,Colombia,"Epidemic / pandemic; Epidemic control measures (lockdown, movement restrictions)",Not reported,Cohort study,NA,NA,15,"Deaths (n), Ratio, Risk",Human
+12050,Robinson E,2019,Democratic Republic of Congo,Armed conflict; Political instability; Population displacement,NA,Cross-sectional study,NA,NA,7,"Deaths (%), Deaths (n), Rate",AI single
+44542,Seck M,2021,Senegal,Not reported,Not reported,Cohort study,NA,NA,5,"Deaths (n), Rate, Risk",Human
+1298,Shaikh Y,2025,occupied Palestinian territory,Armed conflict; Famine / food insecurity; Population displacement; Siege or blockade,Health facility,Case series (retrospective review of patient records); Other (specify),2024,2024,1,Deaths (n),AI single
+185424,Simons E,2023,Democratic Republic of Congo; Other (specify),Epidemic / pandemic,Community,Cross-sectional study,NA,NA,6,"Deaths (%), Deaths (n), Rate, Ratio",AI adjudicated
+39873,Sturgeon JP,2023,Zimbabwe; Multi-country (pooled); Other (specify),Not reported,Health facility,Cohort study,2016,2019,9,"Deaths (n), Ratio, Risk",AI single
+250,Tadesse AW,2025,Ethiopia; Ukraine; Other (specify),Armed conflict; Epidemic / pandemic,Not reported,Cohort study; Secondary analysis of an existing study / dataset,NA,NA,7,"Deaths (n), Rate, Ratio",AI adjudicated
+2456,Tahlil AA,2025,Somalia,Armed conflict; Natural hazard / climate-related crisis; Population displacement,Community,Cross-sectional study,2022,2023,3,"Deaths (%), Deaths (n), Rate",AI adjudicated
+966,Tewo S,2025,Chad,Armed conflict; Epidemic / pandemic; Natural hazard / climate-related crisis; Population displacement,Refugee camp,Other (specify),2024,2024,1,"Deaths (n), Risk",AI adjudicated
+118984,Trickey A,2022,Ukraine,Armed conflict; Epidemic / pandemic,Other (specify),Statistical modelling or small-area estimation,NA,NA,9,"Deaths (n), Other",AI single
+157068,Tufa A,2022,Ethiopia,Epidemic / pandemic,Health facility,Cohort study,NA,NA,4,"Deaths (n), Ratio, Risk",AI single
+3277,Vanhoutte L,2025,Senegal,Not reported,Community,Cohort study; Secondary analysis of an existing study / dataset,NA,NA,8,"Deaths (%), Deaths (n), Other, Rate",AI single
+25139,Vecino-Ortiz AI,2021,Colombia,"Epidemic / pandemic; Epidemic control measures (lockdown, movement restrictions)",Not reported,Ecological study; Secondary analysis of an existing study / dataset,NA,NA,2,"Deaths (n), Other",AI single
+48561,Vélez-Tirado N,2024,Colombia,Epidemic / pandemic,Health facility,Case series (retrospective review of patient records),2022,2022,1,"Deaths (n), Risk",AI adjudicated
+29023,Waya JLL,2020,South Sudan,"Armed conflict; Epidemic / pandemic; Population displacement; Epidemic control measures (lockdown, movement restrictions); Complex emergency (multiple interacting drivers)",Not reported,Cross-sectional study,2020,2020,2,"Deaths (%), Deaths (n), Risk",AI adjudicated
+115153,Weldetsadik AY,2022,Ethiopia,Epidemic / pandemic,Mixed,Cohort study,2020,2021,5,"Deaths (%), Deaths (n), Ratio, Risk",AI adjudicated
+39123,Álvarez-Díaz DA,2022,Colombia,Epidemic / pandemic,Not reported,Cross-sectional study; Secondary analysis of an existing study / dataset,2020,2021,3,"Deaths (%), Deaths (n), Ratio, Risk",AI single

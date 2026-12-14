@@ -1,0 +1,7 @@
+extractor_type,extracted,papers
+AI adjudicated,FALSE,19
+AI adjudicated,TRUE,28
+AI single,FALSE,33
+AI single,TRUE,32
+Human,FALSE,4
+Human,TRUE,7

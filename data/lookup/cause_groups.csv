@@ -1,0 +1,29 @@
+order,pattern,cause_group,vpd
+1,^all-cause,All-cause,FALSE
+2,^others? \(|non-hunger|^other$|^other (causes|conditions|direct|chronic)|^unusual events,Other causes,FALSE
+3,maternal|obstetric|pregnan|abortion|miscarriage,Maternal conditions,FALSE
+4,ill-defined|unknown|don't know|undefined|unavailable|^n/a|coincidental,Unknown or ill-defined,FALSE
+5,air/drone|shelling|artillery|missile|gunshot|grenade|explosive|landmine|\bied\b|suicide bomb|armed clash|^attack|assault|violen|^mob |regains territory|overtakes territory|demonstration,Violence and conflict,FALSE
+6,suicide|hanging|self-harm,Self-harm,FALSE
+7,^trauma|accident|road traffic|\bmvc\b|\bfalls?\b|\bburns?\b|poison|foreign body|drown|^injur|unintentional injur,Unintentional injury,FALSE
+8,measles|diphtheria|pertussis|tetanus|\bafp\b|polio|meningococc|pneumococc|hepatitis|cholera|yellow fever|typhoid|rotavirus,Vaccine-preventable diseases,TRUE
+9,malnutrition|\bsam\b|starvation|undernutrition|nutritional|hunger,Malnutrition and starvation,FALSE
+10,cancer|neoplasm|leuk|tumou?r|progressive disease,Cancers,FALSE
+11,(?<!than )covid|sars-cov,COVID-19,FALSE
+12,ebola|dengue|lassa|monkeypox|mpox,Other epidemic diseases,FALSE
+13,malaria,Malaria and fever,FALSE
+14,diarrh|dysenter|gastro-?enteritis|^age$|intestinal infectious|watery,Diarrhoeal diseases,FALSE
+15,pneumonia|respiratory infection|\bari\b|bronchiolitis|croup|influenza,Lower respiratory infections,FALSE
+16,tuberculosis|\btb\b,Tuberculosis,FALSE
+17,hiv|aids,HIV/AIDS,FALSE
+18,mening|encephalitis,Meningitis and encephalitis,FALSE
+19,sepsis|septic|infection|infectious|parasitic,Sepsis and other infections,FALSE
+20,neonatal|perinatal|prematur|birth|congenital|fetal,Neonatal and congenital,FALSE
+21,stroke|cerebrovascular|hypertens|heart|cardi|vascular|\bchf\b|thrombosis|intracranial,Cardiovascular diseases,FALSE
+22,asthma|chronic respiratory|airway,Chronic respiratory diseases,FALSE
+23,diabet|\bdka\b|thyro,Diabetes and endocrine,FALSE
+24,kidney|renal|liver|digestive|biliary|\bpud\b|gastritis|hernia|abdomen,Digestive and kidney diseases,FALSE
+25,anemi|anaemi|acute chest|sickle|blood loss|jaundice,Blood disorders (incl. sickle cell),FALSE
+26,epilep|seizure,Neurological conditions,FALSE
+27,organ failure|respiratory failure|shock|dehydration|hypoxia|immunosuppression,Organ failure and shock (mechanism),FALSE
+28,.,Other causes,FALSE

@@ -1,0 +1,17 @@
+rec_number,first_author,stratum,check,detail,ResponseId,extractor
+118984,Trickey A,2,Period ends in the future (projection?),2021 - 2030,R_8iV87azYjRCs8Fi,Claude Opus single
+118984,Trickey A,4,Period ends in the future (projection?),2030 - 2030,R_8iV87azYjRCs8Fi,Claude Opus single
+118984,Trickey A,6,Period ends in the future (projection?),2021 - 2030,R_8iV87azYjRCs8Fi,Claude Opus single
+118984,Trickey A,7,Period ends in the future (projection?),2021 - 2030,R_8iV87azYjRCs8Fi,Claude Opus single
+118984,Trickey A,9,Period ends in the future (projection?),2016 - 2030,R_8iV87azYjRCs8Fi,Claude Opus single
+24099,Ibrahim BS,1,Period pools pre-2015 and later deaths,2012 - 2016,R_2JNNyUovnf4y8Rr,Claude Fable adjudicated
+3277,Vanhoutte L,7,Period pools pre-2015 and later deaths,1985 - 2020,R_8fB5rdmDQWDF1hd,Claude Fable single
+3277,Vanhoutte L,8,Period pools pre-2015 and later deaths,1985 - 2017,R_8fB5rdmDQWDF1hd,Claude Fable single
+33661,Kitila FL,1,Period pools pre-2015 and later deaths,2014 - 2019,R_2mRuyf8Z9evTbhv,Claude Fable single
+33661,Kitila FL,2,Period pools pre-2015 and later deaths,2014 - 2019,R_2mRuyf8Z9evTbhv,Claude Fable single
+33661,Kitila FL,3,Period pools pre-2015 and later deaths,2014 - 2019,R_2mRuyf8Z9evTbhv,Claude Fable single
+33661,Kitila FL,4,Period pools pre-2015 and later deaths,2014 - 2019,R_2mRuyf8Z9evTbhv,Claude Fable single
+45591,Egbon OA,1,Period pools pre-2015 and later deaths,1997 - 2021,R_2wG3NxiI5oaYeX4,Oliver Watson
+45591,Egbon OA,2,Period pools pre-2015 and later deaths,1997 - 2021,R_2wG3NxiI5oaYeX4,Oliver Watson
+45591,Egbon OA,3,Period pools pre-2015 and later deaths,1997 - 2021,R_2wG3NxiI5oaYeX4,Oliver Watson
+30869,Al-Dar AA,1,Value outside its own interval,"Ratio comparing groups, All-cause mortality: 0.6 (0.91-3.09)",R_2KHLJBZ1jpQxdzK,Claude Fable single

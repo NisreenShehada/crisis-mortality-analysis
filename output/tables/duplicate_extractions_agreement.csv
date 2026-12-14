@@ -1,0 +1,25 @@
+rec_number,extractor,extractor_type,selected,decision,n_strata,decisions_agree
+120283,Nisreen Shehada,Human,TRUE,Review or commentary (set aside),0,FALSE
+120283,Claude Fable single,AI single,FALSE,Included,3,FALSE
+12428,Nisreen Shehada,Human,TRUE,Included,2,TRUE
+12428,Claude Opus single,AI single,FALSE,Included,4,TRUE
+129348,Paula Christen,Human,TRUE,Review or commentary (set aside),0,FALSE
+129348,Claude Fable single,AI single,FALSE,Figures copied from other sources,0,FALSE
+135425,Nisreen Shehada,Human,TRUE,Included,2,TRUE
+135425,Claude Fable adjudicated,AI adjudicated,FALSE,Included,5,TRUE
+186956,Oliver Watson,Human,TRUE,Included,15,TRUE
+186956,Claude Fable adjudicated,AI adjudicated,FALSE,Included,15,TRUE
+1879,Paula Christen,Human,TRUE,All-cause mortality only,0,TRUE
+1879,Claude Fable single,AI single,FALSE,All-cause mortality only,0,TRUE
+31956,Nisreen Shehada,Human,TRUE,Included,2,TRUE
+31956,Claude Fable adjudicated,AI adjudicated,FALSE,Included,2,TRUE
+39860,Paula Christen,Human,TRUE,Review or commentary (set aside),0,FALSE
+39860,Claude Fable single,AI single,FALSE,Included,4,FALSE
+44542,Nisreen Shehada,Human,TRUE,Included,5,TRUE
+44542,Nisreen Shehada,Human,FALSE,Included,1,TRUE
+44542,Paula Christen,Human,FALSE,Included,1,TRUE
+44542,Claude Fable single,AI single,FALSE,Included,9,TRUE
+45591,Oliver Watson,Human,TRUE,Included,3,TRUE
+45591,Claude Opus single,AI single,FALSE,Included,3,TRUE
+79482,Paula Christen,Human,TRUE,Included,1,TRUE
+79482,Claude Opus single,AI single,FALSE,Included,2,TRUE
